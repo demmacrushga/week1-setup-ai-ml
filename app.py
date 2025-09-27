@@ -9,7 +9,6 @@ app = FastAPI()
 # Load the Hugging Face generator (DialoGPT-small is conversation tuned)
 generator = pipeline("text-generation", model="microsoft/DialoGPT-medium")
 
-
 # Conversation history stored in memory
 chat_history = []
 
